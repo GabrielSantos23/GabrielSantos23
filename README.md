@@ -51,7 +51,7 @@ Sou desenvolvedor brasileiro e gosto de construir software de ponta a ponta: de 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=GabrielSantos23&show_icons=true&count_private=true&theme=github_dark&hide_border=true&title_color=00FFE4&icon_color=00FFE4" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielSantos23&layout=compact&theme=github_dark&hide_border=true&title_color=00FFE4" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielSantos23&bg_color=0d1117&color=ffffff&line=00FFE4&point=ffffff&area=true&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=GabrielSantos23&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00FFE4&fire=00FFE4&currStreakLabel=00FFE4&locale=pt_BR" />
 
 </div>
 
